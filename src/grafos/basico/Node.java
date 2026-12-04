@@ -21,7 +21,7 @@ public class Node {
     }
 
     public void addNeighbor(Node neighbor) {
-        assert (countOfNeighbors < neighbors.length) : "No hay espacio!";
+        assert (this.hasSpace()) : "No hay espacio!";
         neighbors[countOfNeighbors] = neighbor;
         countOfNeighbors++;
     }
