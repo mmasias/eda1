@@ -21,12 +21,15 @@ public class Node {
     }
 
     public void addNeighbor(Node neighbor) {
-        if (countOfNeighbors < neighbors.length) {
-            neighbors[countOfNeighbors] = neighbor;
-            countOfNeighbors++;
-        }
+        assert (countOfNeighbors < neighbors.length) : "No hay espacio!";
+        neighbors[countOfNeighbors] = neighbor;
+        countOfNeighbors++;
     }
 
+    public boolean hasSpace(){
+        return countOfNeighbors<MAX_NEIGHBORS;
+    }
+    
     public Node[] getNeighbors() {
         return neighbors;
     }
