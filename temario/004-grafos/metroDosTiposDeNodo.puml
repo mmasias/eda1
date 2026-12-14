@@ -1,0 +1,42 @@
+@startuml
+skinparam usecase {
+  BackgroundColor #FFFFFF
+  BorderColor #181818
+}
+
+node "Callao L1" as callao
+node "Sol L1" as sol1
+node "Tribunal L1" as trib1
+node "Sol L3" as sol3
+node "PlazaEspaña L3" as plazaEsp3
+node "PlazaEspaña L2" as plazaEsp2
+node "Noviciado L2" as noviciado
+node "Tribunal L2" as trib2
+
+usecase "2 min" as c1
+usecase "2 min" as c2
+usecase "4 min\ntransbordo" as c3
+usecase "3 min" as c4
+usecase "2 min\ntransbordo\nsentido único" as c5
+usecase "3 min" as c6
+usecase "3 min\ntransbordo" as c7
+usecase "5 min" as c8
+
+callao -- c1
+c1 -- sol1
+sol1 -- c2
+c2 -- trib1
+sol1 -- c3
+c3 -- sol3
+sol3 -- c4
+c4 -- plazaEsp3
+plazaEsp3 -- c5
+c5 --> plazaEsp2
+plazaEsp2 -- c6
+c6 -- noviciado
+trib1 -- c7
+c7 -- trib2
+trib2 -- c8
+c8 -- noviciado
+
+@enduml

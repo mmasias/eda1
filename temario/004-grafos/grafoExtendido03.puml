@@ -17,6 +17,7 @@ node "Canal L2" as canal
 node "Moncloa L3" as moncloa
 node "Ventura L3" as ventura
 node "PlazaEspaña L3" as plazaEsp
+node "PlazaEspaña L2" as plazaEsp2
 
 ' Conexiones Línea 1
 opera -- callao: 4 min
@@ -28,6 +29,7 @@ trib1 -- bilbao: 3 min
 noviciado -- trib2: 5 min
 trib2 -- quevedo: 5 min
 quevedo -- canal: 4 min
+noviciado -- plazaEsp2: 3 min
 
 ' Conexiones Línea 3
 moncloa -- ventura: 5 min
@@ -37,4 +39,5 @@ sol3 -- plazaEsp: 3 min
 ' Transbordos
 sol1 .. sol3: 4 min
 trib1 .. trib2: 3 min
+plazaEsp .. plazaEsp2: 2 min
 @enduml

@@ -86,6 +86,18 @@ Implementada la versión básica, le agregaremos la capacidad de verificar si ex
 
 </div>
 
+### El metro: ¿dónde vive la distancia?
+
+Cuando las conexiones tienen un coste (minutos entre estaciones), hay que decidir dónde se guarda ese coste. La respuesta lleva de la lista de adyacencia a dos tipos de nodo y, de ahí, a la matriz de adyacencia.
+
+<div align=center>
+
+|[El metro](metro.md)|
+|:-:|
+|[extendido](/src/grafos/extendido/) / [extendido02](/src/grafos/extendido02/) / [extendido03](/src/grafos/extendido03/)|
+
+</div>
+
 ### A partir de aquí
 
 [🚬](🚬grafos.md)

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="1169px" preserveAspectRatio="none" style="width:321px;height:1169px;" version="1.1" viewBox="0 0 321 1169" width="321px" zoomAndPan="magnify"><defs><filter height="300%" id="fk4dv0qn4l7v5" width="300%" x="-1" y="-1"><feGaussianBlur result="blurOut" stdDeviation="2.0"/><feColorMatrix in="blurOut" result="blurOut2" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .4 0"/><feOffset dx="4.0" dy="4.0" in="blurOut2" result="blurOut3"/><feBlend in="SourceGraphic" in2="blurOut3" mode="normal"/></filter></defs><g><!--MD5=[ab0c800dec6c01522644a59f4d467994]
+entity callao--><polygon fill="#FEFECE" filter="url(#fk4dv0qn4l7v5)" points="104,18.28,114,8.28,204,8.28,204,47.3479,194,57.3479,104,57.3479,104,18.28" style="stroke: #000000; stroke-width: 1.5;"/><line style="stroke: #000000; stroke-width: 1.5;" x1="194" x2="203" y1="18.28" y2="9.28"/><line style="stroke: #000000; stroke-width: 1.5;" x1="104" x2="194" y1="18.28" y2="18.28"/><line style="stroke: #000000; stroke-width: 1.5;" x1="194" x2="194" y1="18.28" y2="57.3479"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="60" x="119" y="43.2459">Callao L1</text><!--MD5=[cace8290c2a06b4b40ba2ca3230da0f7]
+entity sol1--><polygon fill="#FEFECE" filter="url(#fk4dv0qn4l7v5)" points="114.5,220.31,124.5,210.31,193.5,210.31,193.5,249.3779,183.5,259.3779,114.5,259.3779,114.5,220.31" style="stroke: #000000; stroke-width: 1.5;"/><line style="stroke: #000000; stroke-width: 1.5;" x1="183.5" x2="192.5" y1="220.31" y2="211.31"/><line style="stroke: #000000; stroke-width: 1.5;" x1="114.5" x2="183.5" y1="220.31" y2="220.31"/><line style="stroke: #000000; stroke-width: 1.5;" x1="183.5" x2="183.5" y1="220.31" y2="259.3779"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="39" x="129.5" y="245.2759">Sol L1</text><!--MD5=[200652b58fb914d3f75d1aafd7df6b39]
+entity trib1--><polygon fill="#FEFECE" filter="url(#fk4dv0qn4l7v5)" points="30,444.56,40,434.56,146,434.56,146,473.6279,136,483.6279,30,483.6279,30,444.56" style="stroke: #000000; stroke-width: 1.5;"/><line style="stroke: #000000; stroke-width: 1.5;" x1="136" x2="145" y1="444.56" y2="435.56"/><line style="stroke: #000000; stroke-width: 1.5;" x1="30" x2="136" y1="444.56" y2="444.56"/><line style="stroke: #000000; stroke-width: 1.5;" x1="136" x2="136" y1="444.56" y2="483.6279"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="76" x="45" y="469.5259">Tribunal L1</text><!--MD5=[768ae94a2381224f482e2fe961405fc6]
+entity sol3--><polygon fill="#FEFECE" filter="url(#fk4dv0qn4l7v5)" points="184.5,444.56,194.5,434.56,263.5,434.56,263.5,473.6279,253.5,483.6279,184.5,483.6279,184.5,444.56" style="stroke: #000000; stroke-width: 1.5;"/><line style="stroke: #000000; stroke-width: 1.5;" x1="253.5" x2="262.5" y1="444.56" y2="435.56"/><line style="stroke: #000000; stroke-width: 1.5;" x1="184.5" x2="253.5" y1="444.56" y2="444.56"/><line style="stroke: #000000; stroke-width: 1.5;" x1="253.5" x2="253.5" y1="444.56" y2="483.6279"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="39" x="199.5" y="469.5259">Sol L3</text><!--MD5=[605ed5b937e259d50f69710cd4d60333]
+entity plazaEsp3--><polygon fill="#FEFECE" filter="url(#fk4dv0qn4l7v5)" points="156.5,668.8,166.5,658.8,299.5,658.8,299.5,697.8679,289.5,707.8679,156.5,707.8679,156.5,668.8" style="stroke: #000000; stroke-width: 1.5;"/><line style="stroke: #000000; stroke-width: 1.5;" x1="289.5" x2="298.5" y1="668.8" y2="659.8"/><line style="stroke: #000000; stroke-width: 1.5;" x1="156.5" x2="289.5" y1="668.8" y2="668.8"/><line style="stroke: #000000; stroke-width: 1.5;" x1="289.5" x2="289.5" y1="668.8" y2="707.8679"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="103" x="171.5" y="693.7659">PlazaEspaña L3</text><!--MD5=[45e32d446d779b70a066ddb3516c0a74]
+entity plazaEsp2--><polygon fill="#FEFECE" filter="url(#fk4dv0qn4l7v5)" points="152.5,916.9,162.5,906.9,295.5,906.9,295.5,945.9679,285.5,955.9679,152.5,955.9679,152.5,916.9" style="stroke: #000000; stroke-width: 1.5;"/><line style="stroke: #000000; stroke-width: 1.5;" x1="285.5" x2="294.5" y1="916.9" y2="907.9"/><line style="stroke: #000000; stroke-width: 1.5;" x1="152.5" x2="285.5" y1="916.9" y2="916.9"/><line style="stroke: #000000; stroke-width: 1.5;" x1="285.5" x2="285.5" y1="916.9" y2="955.9679"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="103" x="167.5" y="941.8659">PlazaEspaña L2</text><!--MD5=[10eee54836b791b95416e53cc4cb44c1]
+entity noviciado--><polygon fill="#FEFECE" filter="url(#fk4dv0qn4l7v5)" points="89.5,1118.93,99.5,1108.93,214.5,1108.93,214.5,1147.9979,204.5,1157.9979,89.5,1157.9979,89.5,1118.93" style="stroke: #000000; stroke-width: 1.5;"/><line style="stroke: #000000; stroke-width: 1.5;" x1="204.5" x2="213.5" y1="1118.93" y2="1109.93"/><line style="stroke: #000000; stroke-width: 1.5;" x1="89.5" x2="204.5" y1="1118.93" y2="1118.93"/><line style="stroke: #000000; stroke-width: 1.5;" x1="204.5" x2="204.5" y1="1118.93" y2="1157.9979"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="85" x="104.5" y="1143.8959">Noviciado L2</text><!--MD5=[a474adcae2f4f6303e7b2683afc9edfa]
+entity trib2--><polygon fill="#FEFECE" filter="url(#fk4dv0qn4l7v5)" points="6,668.8,16,658.8,122,658.8,122,697.8679,112,707.8679,6,707.8679,6,668.8" style="stroke: #000000; stroke-width: 1.5;"/><line style="stroke: #000000; stroke-width: 1.5;" x1="112" x2="121" y1="668.8" y2="659.8"/><line style="stroke: #000000; stroke-width: 1.5;" x1="6" x2="112" y1="668.8" y2="668.8"/><line style="stroke: #000000; stroke-width: 1.5;" x1="112" x2="112" y1="668.8" y2="707.8679"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="76" x="21" y="693.7659">Tribunal L2</text><ellipse cx="154.0001" cy="133.8331" fill="#FFFFFF" filter="url(#fk4dv0qn4l7v5)" rx="29.8701" ry="16.4831" style="stroke: #181818; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="38" x="135.0001" y="139.867">2 min</text><ellipse cx="96.0001" cy="346.9731" fill="#FFFFFF" filter="url(#fk4dv0qn4l7v5)" rx="29.8701" ry="16.4831" style="stroke: #181818; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="38" x="77.0001" y="353.007">2 min</text><ellipse cx="215.9973" cy="346.9686" fill="#FFFFFF" filter="url(#fk4dv0qn4l7v5)" rx="51.3573" ry="27.5886" style="stroke: #181818; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="38" x="196.9973" y="339.9254">4 min</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="75" x="178.4973" y="358.9933">transbordo</text><ellipse cx="226.0001" cy="571.2131" fill="#FFFFFF" filter="url(#fk4dv0qn4l7v5)" rx="29.8701" ry="16.4831" style="stroke: #181818; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="38" x="207.0001" y="577.247">3 min</text><ellipse cx="225.9968" cy="807.3841" fill="#FFFFFF" filter="url(#fk4dv0qn4l7v5)" rx="61.0868" ry="39.5141" style="stroke: #181818; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="38" x="206.9968" y="788.4465">2 min</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="75" x="188.4968" y="807.5144">transbordo</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="91" x="180.4968" y="826.5824">sentido único</text><ellipse cx="209.0001" cy="1032.4531" fill="#FFFFFF" filter="url(#fk4dv0qn4l7v5)" rx="29.8701" ry="16.4831" style="stroke: #181818; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="38" x="190.0001" y="1038.487">3 min</text><ellipse cx="79.9973" cy="571.2086" fill="#FFFFFF" filter="url(#fk4dv0qn4l7v5)" rx="51.3573" ry="27.5886" style="stroke: #181818; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="38" x="60.9973" y="564.1654">3 min</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="75" x="42.4973" y="583.2333">transbordo</text><ellipse cx="85.0001" cy="931.4331" fill="#FFFFFF" filter="url(#fk4dv0qn4l7v5)" rx="29.8701" ry="16.4831" style="stroke: #181818; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="38" x="66.0001" y="937.467">5 min</text><!--MD5=[949c981715e2aa3b852c7281870ec6d3]
+link callao to c1--><path d="M154,57.78 C154,76.21 154,101.14 154,117.11 " fill="none" id="callao-c1" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[7491112b5900130bc6d2645132e5392e]
+link c1 to sol1--><path d="M154,150.74 C154,166.7 154,191.49 154,209.84 " fill="none" id="c1-sol1" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[f6a3f30cf21a06d920f82c3990f60b48]
+link sol1 to c2--><path d="M141.41,259.74 C130.02,281.37 113.58,312.58 103.93,330.92 " fill="none" id="sol1-c2" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[e27df8e1b8a2eb63b42b3f31963f7d82]
+link c2 to trib1--><path d="M94.85,363.75 C93.51,382.18 91.28,412.88 89.73,434.23 " fill="none" id="c2-trib1" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[8d26caf399af1d0364041d94c594adb3]
+link sol1 to c3--><path d="M167.45,259.74 C177.5,277.58 191.2,301.93 201.49,320.2 " fill="none" id="sol1-c3" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[4389ff5c5d39ea4f0b81e5fcf6ab9244]
+link c3 to sol3--><path d="M217.96,374.91 C219.28,393.12 221.01,416.94 222.28,434.42 " fill="none" id="c3-sol3" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[441922de1fcf1289d62a95e6a2a903f1]
+link sol3 to c4--><path d="M224.43,483.99 C224.82,505.37 225.38,536.1 225.71,554.51 " fill="none" id="sol3-c4" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[1d2a4d31186905ae5273ba2aca6faec5]
+link c4 to plazaEsp3--><path d="M226.29,587.99 C226.62,606.43 227.18,637.12 227.57,658.48 " fill="none" id="c4-plazaEsp3" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[01949ce5ac43d51d78f36d9b9a7b42a2]
+link plazaEsp3 to c5--><path d="M227.61,708.16 C227.33,725.08 226.95,748.19 226.63,767.73 " fill="none" id="plazaEsp3-c5" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[eaacd23973e4aa50e18f8ea7c1879246]
+link c5 to plazaEsp2--><path d="M225.36,847.34 C225.08,864.58 224.75,884.54 224.49,900.58 " fill="none" id="c5-&gt;plazaEsp2" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="224.41,905.23,228.5641,896.3001,224.4959,900.2307,220.5653,896.1626,224.41,905.23" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[affc621931828f0e35fc5e53510b894d]
+link plazaEsp2 to c6--><path d="M220.37,956.4 C217.58,974.83 213.8,999.76 211.38,1015.73 " fill="none" id="plazaEsp2-c6" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[5d325540dd5ce362c1b89e9f65690ffa]
+link c6 to noviciado--><path d="M200.34,1048.49 C191.12,1064.5 176.41,1090.07 165.63,1108.79 " fill="none" id="c6-noviciado" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[cbe25a3a93597201be3dacc0f5180c64]
+link trib1 to c7--><path d="M86.26,483.99 C85,501.44 83.27,525.14 81.96,543.27 " fill="none" id="trib1-c7" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[d900db582bd3e5d2c3c0f40d61fe4bdd]
+link c7 to trib2--><path d="M76.09,599.15 C73.44,617.36 69.98,641.18 67.44,658.67 " fill="none" id="c7-trib2" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[8d8965f6bf5a3532716b758f3ec19942]
+link trib2 to c8--><path d="M66.01,707.93 C70.26,757.74 80.05,872.47 83.65,914.57 " fill="none" id="trib2-c8" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[30d8cee051c06d0eb1ca4a86588fe59e]
+link c8 to noviciado--><path d="M90.26,948.13 C101.95,983.03 130.16,1067.27 144.03,1108.68 " fill="none" id="c8-noviciado" style="stroke: #A80036; stroke-width: 1.0;"/><!--MD5=[2a2c54c4e32df32754bd9c10bc65dec8]
+@startuml
+skinparam usecase {
+  BackgroundColor #FFFFFF
+  BorderColor #181818
+}
+
+node "Callao L1" as callao
+node "Sol L1" as sol1
+node "Tribunal L1" as trib1
+node "Sol L3" as sol3
+node "PlazaEspaña L3" as plazaEsp3
+node "PlazaEspaña L2" as plazaEsp2
+node "Noviciado L2" as noviciado
+node "Tribunal L2" as trib2
+
+usecase "2 min" as c1
+usecase "2 min" as c2
+usecase "4 min\ntransbordo" as c3
+usecase "3 min" as c4
+usecase "2 min\ntransbordo\nsentido único" as c5
+usecase "3 min" as c6
+usecase "3 min\ntransbordo" as c7
+usecase "5 min" as c8
+
+callao - - c1
+c1 - - sol1
+sol1 - - c2
+c2 - - trib1
+sol1 - - c3
+c3 - - sol3
+sol3 - - c4
+c4 - - plazaEsp3
+plazaEsp3 - - c5
+c5 - -> plazaEsp2
+plazaEsp2 - - c6
+c6 - - noviciado
+trib1 - - c7
+c7 - - trib2
+trib2 - - c8
+c8 - - noviciado
+
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 11:22:07 CET 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 25.0.5.1+2-1-26.04.1-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: es
+Country: ES
+--></g></svg>
