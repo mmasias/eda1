@@ -117,9 +117,9 @@ public class Graph {
             
             route = route + currentNode;
             if (currentNode.getLine() != nextNode.getLine()) {
-                route = route + " → TRANSBORDO → ";
+                route = route + " -> TRANSBORDO -> ";
             } else {
-                route = route + " → ";
+                route = route + " -> ";
             }
             totalTime = totalTime + times[i-1];
         }

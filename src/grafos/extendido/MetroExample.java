@@ -33,8 +33,12 @@ public class MetroExample {
         metro.addEdge("Ventura", 3, "Sol", 3, 4);
         metro.addEdge("Sol", 3, "PlazaEspaña", 3, 3);
 
+        metro.addNode("PlazaEspaña", 2);
+        metro.addEdge("Noviciado", 2, "PlazaEspaña", 2, 3);
+
         metro.addEdge("Sol", 1, "Sol", 3, 4);
         metro.addEdge("Tribunal", 1, "Tribunal", 2, 3);
+        metro.addEdge("PlazaEspaña", 3, "PlazaEspaña", 2, 2);
 
         System.out.println("Conexiones Línea 1:");
         metro.printNeighbors("Opera", 1);
@@ -48,6 +52,7 @@ public class MetroExample {
         metro.printNeighbors("Tribunal", 2);
         metro.printNeighbors("Quevedo", 2);
         metro.printNeighbors("Canal", 2);
+        metro.printNeighbors("PlazaEspaña", 2);
 
         System.out.println("Conexiones Línea 3:");
         metro.printNeighbors("Moncloa", 3);
@@ -57,6 +62,11 @@ public class MetroExample {
 
         System.out.println("Búsqueda de rutas:");
         System.out.println(metro.findPath("Opera", 1, "Callao", 1));
+        System.out.println(metro.findPath("Callao", 1, "Noviciado", 2));
+        System.out.println(metro.findPath("Noviciado", 2, "Callao", 1));
+        System.out.println(metro.findPath("Moncloa", 3, "Bilbao", 1));
+        System.out.println(metro.findPath("Moncloa", 3, "Noviciado", 2));
+        System.out.println(metro.findPath("Noviciado", 2, "Moncloa", 3));
 
     }
 }
